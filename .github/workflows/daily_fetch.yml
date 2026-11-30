@@ -19,7 +19,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-      - run: python fetch_arrival.py
-        env:
-         SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-         SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      # - run: python fetch_arrival.py
+      #   env:
+      #    SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      #    SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
